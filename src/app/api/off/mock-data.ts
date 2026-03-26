@@ -1,0 +1,60 @@
+import { Product } from "@/types/product";
+
+export const MOCK_PRODUCTS: Product[] = [
+  {
+    code: "890111100001",
+    product_name: "Classic Salted Chips",
+    categories: "Snacks, Chips",
+    ingredients_text: "Potatoes, vegetable oil, iodized salt.",
+    nutrition_grades: "d",
+    labels: "vegetarian",
+    brands: "CrunchBite",
+    quantity: "150 g",
+    image_url: "",
+    nutriments: { "energy-kcal_100g": 545, fat_100g: 35, carbohydrates_100g: 51, proteins_100g: 6 },
+  },
+  {
+    code: "890111100002",
+    product_name: "Whole Grain Oats",
+    categories: "Breakfasts, Cereals",
+    ingredients_text: "100% whole grain rolled oats.",
+    nutrition_grades: "a",
+    labels: "vegan, high-fiber",
+    brands: "MorningHarvest",
+    quantity: "500 g",
+    image_url: "",
+    nutriments: { "energy-kcal_100g": 389, fat_100g: 6.9, carbohydrates_100g: 66, proteins_100g: 17 },
+  },
+  {
+    code: "890111100003",
+    product_name: "Greek Yogurt",
+    categories: "Dairies, Yogurts",
+    ingredients_text: "Pasteurized milk, yogurt culture.",
+    nutrition_grades: "b",
+    labels: "gluten-free",
+    brands: "DairyDrop",
+    quantity: "180 g",
+    image_url: "",
+    nutriments: { "energy-kcal_100g": 97, fat_100g: 4.2, carbohydrates_100g: 5.1, proteins_100g: 9.3 },
+  },
+  {
+    code: "890111100004",
+    product_name: "Orange Juice",
+    categories: "Beverages, Juices",
+    ingredients_text: "Orange juice from concentrate.",
+    nutrition_grades: "c",
+    labels: "vegan",
+    brands: "FreshSip",
+    quantity: "1 L",
+    image_url: "",
+    nutriments: { "energy-kcal_100g": 45, fat_100g: 0.2, carbohydrates_100g: 10.4, proteins_100g: 0.7 },
+  },
+];
+
+export const MOCK_CATEGORIES = [
+  { slug: "beverages", name: "Beverages" },
+  { slug: "snacks", name: "Snacks" },
+  { slug: "dairies", name: "Dairy" },
+  { slug: "breakfasts", name: "Breakfast" },
+  { slug: "cereals", name: "Cereals" },
+];
